@@ -1,0 +1,77 @@
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment/config secrets
+.env
+.env.*
+local_settings.py
+settings_local.py
+instance/
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+wheelhouse/
+*.egg
+pip-wheel-metadata/
+
+# Test / coverage / tooling
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.nox/
+.tox/
+.mypy_cache/
+.pytype/
+.hypothesis/
+
+# Caches / temporary
+.cache/
+tmp/
+temp/
+*.tmp
+
+# Databases / runtime files
+*.db
+*.sqlite3
+db.sqlite3
+*.sqlite
+*.pid
+*.sock
+
+# Logs
+*.log
+npm-debug.log*
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Compiled extensions
+*.so
+
+# Misc
+*.pyc
+*.pyo
+*.pyd
+.coverage.*

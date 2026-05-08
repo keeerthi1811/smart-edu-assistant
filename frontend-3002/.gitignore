@@ -1,0 +1,40 @@
+# Node modules and dependency logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs (Vite)
+dist/
+.vite/
+build/
+out/
+
+# Environment files (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Test coverage / reports
+coverage/
+.nyc_output/
+
+# Caches
+.cache/
+.cache-loader/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Misc
+*.log
+.eslintcache
